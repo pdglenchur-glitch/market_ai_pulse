@@ -2268,6 +2268,13 @@
     "trend": "down"
   },
   {
+    "series": "10y_yield",
+    "date": "2026-12-03",
+    "value": 5.08,
+    "change": 0.23000000000000043,
+    "trend": "up"
+  },
+  {
     "series": "cpi",
     "date": "2025-07-01",
     "value": 322.169,
@@ -2485,6 +2492,13 @@
     "trend": "up"
   },
   {
+    "series": "fed_funds_rate",
+    "date": "2026-11-01",
+    "value": 3.88,
+    "change": 0.0,
+    "trend": "flat"
+  },
+  {
     "series": "unemployment_rate",
     "date": "2025-07-01",
     "value": 4.3,
@@ -2587,6 +2601,13 @@
     "date": "2026-10-01",
     "value": 4.1,
     "change": -0.10000000000000053,
+    "trend": "down"
+  },
+  {
+    "series": "unemployment_rate",
+    "date": "2026-11-01",
+    "value": 4.0,
+    "change": -0.09999999999999964,
     "trend": "down"
   }
 ]

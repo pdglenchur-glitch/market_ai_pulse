@@ -2340,6 +2340,11 @@
     "count": 807
   },
   {
+    "category": "cs.AI",
+    "snapshot_date": "2026-12-06",
+    "count": 1097
+  },
+  {
     "category": "cs.LG",
     "snapshot_date": "2025-07-22",
     "count": 746
@@ -4678,5 +4683,10 @@
     "category": "cs.LG",
     "snapshot_date": "2026-11-28",
     "count": 761
+  },
+  {
+    "category": "cs.LG",
+    "snapshot_date": "2026-12-06",
+    "count": 984
   }
 ]

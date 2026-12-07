@@ -1708,5 +1708,30 @@
     "symbol": "^GSPC",
     "date": "2026-11-27",
     "rolling_20d_volatility": 0.020432702018907484
+  },
+  {
+    "symbol": "^GSPC",
+    "date": "2026-11-30",
+    "rolling_20d_volatility": 0.02018660605382022
+  },
+  {
+    "symbol": "^GSPC",
+    "date": "2026-12-01",
+    "rolling_20d_volatility": 0.020274156553972116
+  },
+  {
+    "symbol": "^GSPC",
+    "date": "2026-12-02",
+    "rolling_20d_volatility": 0.020248413056398053
+  },
+  {
+    "symbol": "^GSPC",
+    "date": "2026-12-03",
+    "rolling_20d_volatility": 0.019868905201147813
+  },
+  {
+    "symbol": "^GSPC",
+    "date": "2026-12-04",
+    "rolling_20d_volatility": 0.017584803333454132
   }
 ]
