@@ -2082,6 +2082,12 @@
     "daily_return": -0.06533364333875832
   },
   {
+    "symbol": "AMAT",
+    "date": "2026-12-07",
+    "volume": 6356500,
+    "daily_return": -0.029664179104477672
+  },
+  {
     "symbol": "AMD",
     "date": "2025-07-22",
     "volume": 49028000,
@@ -4160,8 +4166,14 @@
   {
     "symbol": "AMD",
     "date": "2026-12-04",
-    "volume": 34571500,
+    "volume": 34688900,
     "daily_return": -0.08011336989988381
+  },
+  {
+    "symbol": "AMD",
+    "date": "2026-12-07",
+    "volume": 21992700,
+    "daily_return": -0.04976282307044374
   },
   {
     "symbol": "AMZN",
@@ -6242,8 +6254,14 @@
   {
     "symbol": "AMZN",
     "date": "2026-12-04",
-    "volume": 37632700,
+    "volume": 37754900,
     "daily_return": -0.016461859494551215
+  },
+  {
+    "symbol": "AMZN",
+    "date": "2026-12-07",
+    "volume": 30105600,
+    "daily_return": 0.0029074336005028316
   },
   {
     "symbol": "ANET",
@@ -8324,8 +8342,14 @@
   {
     "symbol": "ANET",
     "date": "2026-12-04",
-    "volume": 6178200,
+    "volume": 6204700,
     "daily_return": -0.025354213273676332
+  },
+  {
+    "symbol": "ANET",
+    "date": "2026-12-07",
+    "volume": 5699600,
+    "daily_return": -0.024738587095128908
   },
   {
     "symbol": "AVGO",
@@ -10406,8 +10430,14 @@
   {
     "symbol": "AVGO",
     "date": "2026-12-04",
-    "volume": 28200900,
+    "volume": 28288600,
     "daily_return": -0.0781794931411299
+  },
+  {
+    "symbol": "AVGO",
+    "date": "2026-12-07",
+    "volume": 22462200,
+    "daily_return": -0.021943376001008826
   },
   {
     "symbol": "BE",
@@ -12488,8 +12518,14 @@
   {
     "symbol": "BE",
     "date": "2026-12-04",
-    "volume": 15269400,
+    "volume": 15380800,
     "daily_return": -0.05136895853508238
+  },
+  {
+    "symbol": "BE",
+    "date": "2026-12-07",
+    "volume": 14839000,
+    "daily_return": -0.09391675560298818
   },
   {
     "symbol": "BOTZ",
@@ -14574,6 +14610,12 @@
     "daily_return": -0.03339694656488552
   },
   {
+    "symbol": "BOTZ",
+    "date": "2026-12-07",
+    "volume": 692900,
+    "daily_return": -0.020401447844685783
+  },
+  {
     "symbol": "CEG",
     "date": "2025-07-22",
     "volume": 1780100,
@@ -16656,6 +16698,12 @@
     "daily_return": -0.05863377609108155
   },
   {
+    "symbol": "CEG",
+    "date": "2026-12-07",
+    "volume": 2980900,
+    "daily_return": -0.019431566216488696
+  },
+  {
     "symbol": "CRWV",
     "date": "2025-07-22",
     "volume": 9407300,
@@ -18734,8 +18782,14 @@
   {
     "symbol": "CRWV",
     "date": "2026-12-04",
-    "volume": 53440200,
+    "volume": 53778200,
     "daily_return": -0.12229952398388869
+  },
+  {
+    "symbol": "CRWV",
+    "date": "2026-12-07",
+    "volume": 58743300,
+    "daily_return": -0.05652899457655405
   },
   {
     "symbol": "DLR",
@@ -20820,6 +20874,12 @@
     "daily_return": -0.010686131386861386
   },
   {
+    "symbol": "DLR",
+    "date": "2026-12-07",
+    "volume": 1676600,
+    "daily_return": -0.01782552237044022
+  },
+  {
     "symbol": "GOOGL",
     "date": "2025-07-22",
     "volume": 44660200,
@@ -22851,55 +22911,61 @@
     "symbol": "GOOGL",
     "date": "2026-11-23",
     "volume": 44375600,
-    "daily_return": 0.0633646198499755
+    "daily_return": 0.0625353386859662
   },
   {
     "symbol": "GOOGL",
     "date": "2026-11-24",
     "volume": 33924200,
-    "daily_return": -0.010811768876285044
+    "daily_return": -0.010820207180360478
   },
   {
     "symbol": "GOOGL",
     "date": "2026-11-25",
     "volume": 41283700,
-    "daily_return": -0.021322343666009633
+    "daily_return": -0.021303303087903017
   },
   {
     "symbol": "GOOGL",
     "date": "2026-11-27",
     "volume": 22623000,
-    "daily_return": 0.006810692054192445
+    "daily_return": 0.0068159331598813214
   },
   {
     "symbol": "GOOGL",
     "date": "2026-11-30",
     "volume": 70487000,
-    "daily_return": 0.073465231306372
+    "daily_return": 0.0734485896269336
   },
   {
     "symbol": "GOOGL",
     "date": "2026-12-01",
     "volume": 41877600,
-    "daily_return": 0.016330126033337826
+    "daily_return": 0.016342861017868623
   },
   {
     "symbol": "GOOGL",
     "date": "2026-12-02",
     "volume": 35797300,
-    "daily_return": -0.027835189012600913
+    "daily_return": -0.02782318598832352
   },
   {
     "symbol": "GOOGL",
     "date": "2026-12-03",
     "volume": 27739300,
-    "daily_return": 0.0002743202002536916
+    "daily_return": 0.00027452729830817086
   },
   {
     "symbol": "GOOGL",
     "date": "2026-12-04",
-    "volume": 28694100,
-    "daily_return": -0.021665352576188658
+    "volume": 28817100,
+    "daily_return": -0.021681704346632795
+  },
+  {
+    "symbol": "GOOGL",
+    "date": "2026-12-07",
+    "volume": 25557200,
+    "daily_return": 0.009047234982641877
   },
   {
     "symbol": "META",
@@ -24980,8 +25046,14 @@
   {
     "symbol": "META",
     "date": "2026-12-04",
-    "volume": 13591400,
+    "volume": 13634100,
     "daily_return": -0.002884416184602549
+  },
+  {
+    "symbol": "META",
+    "date": "2026-12-07",
+    "volume": 15771500,
+    "daily_return": 0.03979542911938625
   },
   {
     "symbol": "MSFT",
@@ -27062,8 +27134,14 @@
   {
     "symbol": "MSFT",
     "date": "2026-12-04",
-    "volume": 28161900,
+    "volume": 28213200,
     "daily_return": -0.03662948770096982
+  },
+  {
+    "symbol": "MSFT",
+    "date": "2026-12-07",
+    "volume": 22016700,
+    "daily_return": 0.01904444444444443
   },
   {
     "symbol": "MU",
@@ -29144,8 +29222,14 @@
   {
     "symbol": "MU",
     "date": "2026-12-04",
-    "volume": 36169900,
+    "volume": 36436000,
     "daily_return": -0.04469846275128102
+  },
+  {
+    "symbol": "MU",
+    "date": "2026-12-07",
+    "volume": 30653400,
+    "daily_return": -0.06733784452880018
   },
   {
     "symbol": "NVDA",
@@ -31226,8 +31310,14 @@
   {
     "symbol": "NVDA",
     "date": "2026-12-04",
-    "volume": 341870600,
+    "volume": 345830900,
     "daily_return": -0.07810320781032072
+  },
+  {
+    "symbol": "NVDA",
+    "date": "2026-12-07",
+    "volume": 328936700,
+    "daily_return": -0.057200489878250826
   },
   {
     "symbol": "PLTR",
@@ -33308,8 +33398,14 @@
   {
     "symbol": "PLTR",
     "date": "2026-12-04",
-    "volume": 14713200,
+    "volume": 14798300,
     "daily_return": -0.021180612862408663
+  },
+  {
+    "symbol": "PLTR",
+    "date": "2026-12-07",
+    "volume": 14143100,
+    "daily_return": -0.002023381294963946
   },
   {
     "symbol": "SMCI",
@@ -35390,8 +35486,14 @@
   {
     "symbol": "SMCI",
     "date": "2026-12-04",
-    "volume": 27515400,
+    "volume": 27721600,
     "daily_return": -0.053991515618974105
+  },
+  {
+    "symbol": "SMCI",
+    "date": "2026-12-07",
+    "volume": 28563600,
+    "daily_return": -0.05911129229514891
   },
   {
     "symbol": "TSM",
@@ -37472,8 +37574,14 @@
   {
     "symbol": "TSM",
     "date": "2026-12-04",
-    "volume": 13904500,
+    "volume": 13953800,
     "daily_return": -0.04690865576386115
+  },
+  {
+    "symbol": "TSM",
+    "date": "2026-12-07",
+    "volume": 20349300,
+    "daily_return": -0.04913367372562153
   },
   {
     "symbol": "VRT",
