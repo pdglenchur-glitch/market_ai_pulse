@@ -532,7 +532,7 @@
   {
     "repo": "huggingface/transformers",
     "snapshot_date": "2026-12-08",
-    "stars": 169728
+    "stars": 169762
   },
   {
     "repo": "langchain-ai/langchain",
@@ -1067,7 +1067,7 @@
   {
     "repo": "langchain-ai/langchain",
     "snapshot_date": "2026-12-08",
-    "stars": 150494
+    "stars": 150550
   },
   {
     "repo": "ollama/ollama",
@@ -1602,7 +1602,7 @@
   {
     "repo": "ollama/ollama",
     "snapshot_date": "2026-12-08",
-    "stars": 189529
+    "stars": 189640
   },
   {
     "repo": "openai/openai-python",
@@ -2137,7 +2137,7 @@
   {
     "repo": "openai/openai-python",
     "snapshot_date": "2026-12-08",
-    "stars": 32318
+    "stars": 32332
   },
   {
     "repo": "pytorch/pytorch",
@@ -2672,6 +2672,6 @@
   {
     "repo": "pytorch/pytorch",
     "snapshot_date": "2026-12-08",
-    "stars": 106023
+    "stars": 106051
   }
 ]

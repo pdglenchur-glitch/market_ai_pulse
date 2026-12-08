@@ -2282,6 +2282,13 @@
     "trend": "down"
   },
   {
+    "series": "10y_yield",
+    "date": "2026-12-07",
+    "value": 5.01,
+    "change": 0.0,
+    "trend": "flat"
+  },
+  {
     "series": "cpi",
     "date": "2025-07-01",
     "value": 322.169,

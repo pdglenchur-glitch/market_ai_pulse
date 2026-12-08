@@ -4176,6 +4176,18 @@
     "daily_return": -0.029664179104477672
   },
   {
+    "symbol": "AMAT",
+    "category": "ai_basket",
+    "date": "2026-12-08",
+    "open": 318.11,
+    "high": 323.79,
+    "low": 312.71,
+    "close": 316.38,
+    "volume": 5017866,
+    "change": 4.319999999999993,
+    "daily_return": 0.013843491636223781
+  },
+  {
     "symbol": "AMD",
     "category": "ai_basket",
     "date": "2025-07-22",
@@ -8347,9 +8359,21 @@
     "high": 431.97,
     "low": 417.72,
     "close": 428.69,
-    "volume": 21992700,
+    "volume": 22091100,
     "change": -22.44999999999999,
     "daily_return": -0.04976282307044374
+  },
+  {
+    "symbol": "AMD",
+    "category": "ai_basket",
+    "date": "2026-12-08",
+    "open": 433.24,
+    "high": 433.59,
+    "low": 414.68,
+    "close": 418.96,
+    "volume": 19587355,
+    "change": -9.730000000000018,
+    "daily_return": -0.022697053815111196
   },
   {
     "symbol": "AMZN",
@@ -12523,9 +12547,21 @@
     "high": 257.85,
     "low": 254.15,
     "close": 255.26,
-    "volume": 30105600,
+    "volume": 30139500,
     "change": 0.7399999999999807,
     "daily_return": 0.0029074336005028316
+  },
+  {
+    "symbol": "AMZN",
+    "category": "ai_basket",
+    "date": "2026-12-08",
+    "open": 256.79,
+    "high": 261.56,
+    "low": 255.66,
+    "close": 259.43,
+    "volume": 30869670,
+    "change": 4.170000000000016,
+    "daily_return": 0.016336284572592712
   },
   {
     "symbol": "ANET",
@@ -16704,6 +16740,18 @@
     "daily_return": -0.024738587095128908
   },
   {
+    "symbol": "ANET",
+    "category": "ai_basket",
+    "date": "2026-12-08",
+    "open": 192.99,
+    "high": 198.6,
+    "low": 190.21,
+    "close": 193.62,
+    "volume": 8063270,
+    "change": 2.420000000000016,
+    "daily_return": 0.012656903765690461
+  },
+  {
     "symbol": "AVGO",
     "category": "ai_basket",
     "date": "2025-07-22",
@@ -20875,9 +20923,21 @@
     "high": 311.5,
     "low": 300.75,
     "close": 310.22,
-    "volume": 22462200,
+    "volume": 22523600,
     "change": -6.9599999999999795,
     "daily_return": -0.021943376001008826
+  },
+  {
+    "symbol": "AVGO",
+    "category": "ai_basket",
+    "date": "2026-12-08",
+    "open": 311.8,
+    "high": 315.09,
+    "low": 305.61,
+    "close": 312.04,
+    "volume": 23138535,
+    "change": 1.8199999999999932,
+    "daily_return": 0.005866804203468484
   },
   {
     "symbol": "BE",
@@ -25051,9 +25111,21 @@
     "high": 202.0,
     "low": 189.64,
     "close": 195.27,
-    "volume": 14839000,
+    "volume": 14910700,
     "change": -20.23999999999998,
     "daily_return": -0.09391675560298818
+  },
+  {
+    "symbol": "BE",
+    "category": "ai_basket",
+    "date": "2026-12-08",
+    "open": 196.96,
+    "high": 197.5,
+    "low": 182.02,
+    "close": 188.74,
+    "volume": 12212679,
+    "change": -6.530000000000001,
+    "daily_return": -0.03344087673477749
   },
   {
     "symbol": "BOTZ",
@@ -29232,6 +29304,18 @@
     "daily_return": -0.020401447844685783
   },
   {
+    "symbol": "BOTZ",
+    "category": "ai_basket",
+    "date": "2026-12-08",
+    "open": 30.19,
+    "high": 30.23,
+    "low": 29.9,
+    "close": 30.18,
+    "volume": 926118,
+    "change": 0.41000000000000014,
+    "daily_return": 0.013772253946926442
+  },
+  {
     "symbol": "CEG",
     "category": "ai_basket",
     "date": "2025-07-22",
@@ -33406,6 +33490,18 @@
     "volume": 2980900,
     "change": -4.820000000000022,
     "daily_return": -0.019431566216488696
+  },
+  {
+    "symbol": "CEG",
+    "category": "ai_basket",
+    "date": "2026-12-08",
+    "open": 243.44,
+    "high": 245.0,
+    "low": 236.81,
+    "close": 240.12,
+    "volume": 2803106,
+    "change": -3.109999999999985,
+    "daily_return": -0.012786251695925607
   },
   {
     "symbol": "CRWV",
@@ -41760,6 +41856,18 @@
     "daily_return": -0.01782552237044022
   },
   {
+    "symbol": "DLR",
+    "category": "ai_basket",
+    "date": "2026-12-08",
+    "open": 166.36,
+    "high": 167.95,
+    "low": 165.29,
+    "close": 166.61,
+    "volume": 2248492,
+    "change": 0.21000000000000796,
+    "daily_return": 0.0012620192307692785
+  },
+  {
     "symbol": "GOOGL",
     "category": "ai_basket",
     "date": "2025-07-22",
@@ -45931,9 +46039,21 @@
     "high": 291.76,
     "low": 286.74,
     "close": 287.75,
-    "volume": 25557200,
+    "volume": 25616800,
     "change": 2.579999999999984,
     "daily_return": 0.009047234982641877
+  },
+  {
+    "symbol": "GOOGL",
+    "category": "ai_basket",
+    "date": "2026-12-08",
+    "open": 289.63,
+    "high": 290.39,
+    "low": 283.87,
+    "close": 284.55,
+    "volume": 29857520,
+    "change": -3.1999999999999886,
+    "daily_return": -0.011120764552562949
   },
   {
     "symbol": "META",
@@ -50107,9 +50227,21 @@
     "high": 659.18,
     "low": 637.32,
     "close": 650.6,
-    "volume": 15771500,
+    "volume": 15804100,
     "change": 24.899999999999977,
     "daily_return": 0.03979542911938625
+  },
+  {
+    "symbol": "META",
+    "category": "ai_basket",
+    "date": "2026-12-08",
+    "open": 659.58,
+    "high": 669.3,
+    "low": 655.2,
+    "close": 660.62,
+    "volume": 16800672,
+    "change": 10.019999999999982,
+    "daily_return": 0.01540116815247461
   },
   {
     "symbol": "MSFT",
@@ -54283,9 +54415,21 @@
     "high": 460.17,
     "low": 450.52,
     "close": 458.57,
-    "volume": 22016700,
+    "volume": 22044700,
     "change": 8.569999999999993,
     "daily_return": 0.01904444444444443
+  },
+  {
+    "symbol": "MSFT",
+    "category": "ai_basket",
+    "date": "2026-12-08",
+    "open": 462.18,
+    "high": 477.83,
+    "low": 460.69,
+    "close": 476.88,
+    "volume": 26398709,
+    "change": 18.310000000000002,
+    "daily_return": 0.039928473297424605
   },
   {
     "symbol": "MU",
@@ -58459,9 +58603,21 @@
     "high": 682.13,
     "low": 653.88,
     "close": 678.12,
-    "volume": 30653400,
+    "volume": 31010300,
     "change": -48.960000000000036,
     "daily_return": -0.06733784452880018
+  },
+  {
+    "symbol": "MU",
+    "category": "ai_basket",
+    "date": "2026-12-08",
+    "open": 682.49,
+    "high": 688.56,
+    "low": 658.35,
+    "close": 665.15,
+    "volume": 24695853,
+    "change": -12.970000000000027,
+    "daily_return": -0.019126408305314733
   },
   {
     "symbol": "NVDA",
@@ -62635,9 +62791,21 @@
     "high": 132.46,
     "low": 126.54,
     "close": 130.87,
-    "volume": 328936700,
+    "volume": 330417400,
     "change": -7.939999999999998,
     "daily_return": -0.057200489878250826
+  },
+  {
+    "symbol": "NVDA",
+    "category": "ai_basket",
+    "date": "2026-12-08",
+    "open": 130.69,
+    "high": 132.93,
+    "low": 128.75,
+    "close": 129.86,
+    "volume": 229869305,
+    "change": -1.009999999999991,
+    "daily_return": -0.0077175823336134396
   },
   {
     "symbol": "PLTR",
@@ -66811,9 +66979,21 @@
     "high": 181.09,
     "low": 174.28,
     "close": 177.56,
-    "volume": 14143100,
+    "volume": 14255800,
     "change": -0.3599999999999852,
     "daily_return": -0.002023381294963946
+  },
+  {
+    "symbol": "PLTR",
+    "category": "ai_basket",
+    "date": "2026-12-08",
+    "open": 179.57,
+    "high": 187.0,
+    "low": 178.8,
+    "close": 184.42,
+    "volume": 16616330,
+    "change": 6.859999999999985,
+    "daily_return": 0.03863482766388818
   },
   {
     "symbol": "SMCI",
@@ -70987,9 +71167,21 @@
     "high": 23.59,
     "low": 22.74,
     "close": 23.08,
-    "volume": 28563600,
+    "volume": 28824000,
     "change": -1.4500000000000028,
     "daily_return": -0.05911129229514891
+  },
+  {
+    "symbol": "SMCI",
+    "category": "ai_basket",
+    "date": "2026-12-08",
+    "open": 23.25,
+    "high": 23.29,
+    "low": 20.76,
+    "close": 22.34,
+    "volume": 48751649,
+    "change": -0.7399999999999984,
+    "daily_return": -0.03206239168110912
   },
   {
     "symbol": "TSM",
@@ -75163,9 +75355,21 @@
     "high": 346.25,
     "low": 337.67,
     "close": 340.8,
-    "volume": 20349300,
+    "volume": 20388900,
     "change": -17.610000000000014,
     "daily_return": -0.04913367372562153
+  },
+  {
+    "symbol": "TSM",
+    "category": "ai_basket",
+    "date": "2026-12-08",
+    "open": 343.35,
+    "high": 347.65,
+    "low": 337.42,
+    "close": 337.64,
+    "volume": 13370053,
+    "change": -3.160000000000025,
+    "daily_return": -0.009272300469483642
   },
   {
     "symbol": "VRT",
@@ -79327,9 +79531,33 @@
     "high": 196.23,
     "low": 185.18,
     "close": 191.54,
-    "volume": 5999700,
+    "volume": 6024600,
     "change": -14.0,
     "daily_return": -0.06811326262527975
+  },
+  {
+    "symbol": "VRT",
+    "category": "ai_basket",
+    "date": "2026-12-07",
+    "open": 177.15,
+    "high": 182.28,
+    "low": 172.9,
+    "close": 174.77,
+    "volume": 7883200,
+    "change": -16.769999999999982,
+    "daily_return": -0.08755351362639649
+  },
+  {
+    "symbol": "VRT",
+    "category": "ai_basket",
+    "date": "2026-12-08",
+    "open": 175.79,
+    "high": 179.05,
+    "low": 170.07,
+    "close": 178.85,
+    "volume": 4990932,
+    "change": 4.079999999999984,
+    "daily_return": 0.023344967671797126
   },
   {
     "symbol": "XLB",
@@ -83503,9 +83731,21 @@
     "high": 52.79,
     "low": 51.64,
     "close": 51.72,
-    "volume": 12164900,
+    "volume": 12187300,
     "change": -0.8700000000000045,
     "daily_return": -0.016543069024529462
+  },
+  {
+    "symbol": "XLB",
+    "category": "sector",
+    "date": "2026-12-08",
+    "open": 51.73,
+    "high": 51.83,
+    "low": 50.84,
+    "close": 51.13,
+    "volume": 14265013,
+    "change": -0.5899999999999963,
+    "daily_return": -0.011407579273008436
   },
   {
     "symbol": "XLC",
@@ -87684,6 +87924,18 @@
     "daily_return": 0.017402573359252018
   },
   {
+    "symbol": "XLC",
+    "category": "sector",
+    "date": "2026-12-08",
+    "open": 110.57,
+    "high": 112.16,
+    "low": 110.38,
+    "close": 111.77,
+    "volume": 7396998,
+    "change": 1.8599999999999994,
+    "daily_return": 0.016922936948412334
+  },
+  {
     "symbol": "XLE",
     "category": "sector",
     "date": "2025-07-22",
@@ -91860,6 +92112,18 @@
     "daily_return": -0.006676204101096719
   },
   {
+    "symbol": "XLE",
+    "category": "sector",
+    "date": "2026-12-08",
+    "open": 62.6,
+    "high": 62.89,
+    "low": 62.25,
+    "close": 62.66,
+    "volume": 19550208,
+    "change": 0.1699999999999946,
+    "daily_return": 0.0027204352696430564
+  },
+  {
     "symbol": "XLF",
     "category": "sector",
     "date": "2025-07-22",
@@ -96031,9 +96295,21 @@
     "high": 56.92,
     "low": 56.2,
     "close": 56.25,
-    "volume": 28282300,
+    "volume": 28297300,
     "change": -0.20000000000000284,
     "daily_return": -0.0035429583702391997
+  },
+  {
+    "symbol": "XLF",
+    "category": "sector",
+    "date": "2026-12-08",
+    "open": 56.37,
+    "high": 56.43,
+    "low": 55.8,
+    "close": 56.37,
+    "volume": 35422336,
+    "change": 0.11999999999999744,
+    "daily_return": 0.002133333333333288
   },
   {
     "symbol": "XLI",
@@ -100212,6 +100488,18 @@
     "daily_return": -0.021916202754175267
   },
   {
+    "symbol": "XLI",
+    "category": "sector",
+    "date": "2026-12-08",
+    "open": 167.05,
+    "high": 167.45,
+    "low": 164.95,
+    "close": 166.77,
+    "volume": 6497456,
+    "change": -0.13999999999998636,
+    "daily_return": -0.0008387753879335352
+  },
+  {
     "symbol": "XLK",
     "category": "sector",
     "date": "2025-07-22",
@@ -104386,6 +104674,18 @@
     "volume": 12457800,
     "change": -3.5800000000000125,
     "daily_return": -0.022262297120825898
+  },
+  {
+    "symbol": "XLK",
+    "category": "sector",
+    "date": "2026-12-08",
+    "open": 158.32,
+    "high": 160.4,
+    "low": 157.71,
+    "close": 159.55,
+    "volume": 8264164,
+    "change": 2.3200000000000216,
+    "daily_return": 0.014755453793805391
   },
   {
     "symbol": "XLP",
@@ -108564,6 +108864,18 @@
     "daily_return": -0.001835456704815393
   },
   {
+    "symbol": "XLP",
+    "category": "sector",
+    "date": "2026-12-08",
+    "open": 91.96,
+    "high": 92.49,
+    "low": 91.85,
+    "close": 91.98,
+    "volume": 10321554,
+    "change": -0.46999999999999886,
+    "daily_return": -0.0050838290968090736
+  },
+  {
     "symbol": "XLRE",
     "category": "sector",
     "date": "2025-07-22",
@@ -112738,6 +113050,18 @@
     "volume": 7162800,
     "change": -0.1700000000000017,
     "daily_return": -0.003832281334535656
+  },
+  {
+    "symbol": "XLRE",
+    "category": "sector",
+    "date": "2026-12-08",
+    "open": 44.12,
+    "high": 44.24,
+    "low": 43.9,
+    "close": 44.07,
+    "volume": 6168947,
+    "change": -0.11999999999999744,
+    "daily_return": -0.0027155465037338187
   },
   {
     "symbol": "XLU",
@@ -116916,6 +117240,18 @@
     "daily_return": -0.005629362756136006
   },
   {
+    "symbol": "XLU",
+    "category": "sector",
+    "date": "2026-12-08",
+    "open": 43.91,
+    "high": 44.09,
+    "low": 43.66,
+    "close": 43.72,
+    "volume": 26084174,
+    "change": -0.4399999999999977,
+    "daily_return": -0.009963768115941978
+  },
+  {
     "symbol": "XLV",
     "category": "sector",
     "date": "2025-07-22",
@@ -121090,6 +121426,18 @@
     "volume": 11418100,
     "change": -0.03999999999999204,
     "daily_return": -0.0002157730067968068
+  },
+  {
+    "symbol": "XLV",
+    "category": "sector",
+    "date": "2026-12-08",
+    "open": 185.13,
+    "high": 186.08,
+    "low": 184.7,
+    "close": 185.1,
+    "volume": 9843024,
+    "change": -0.2400000000000091,
+    "daily_return": -0.0012949174490126745
   },
   {
     "symbol": "XLY",
@@ -125268,6 +125616,18 @@
     "daily_return": -0.02184243434764489
   },
   {
+    "symbol": "XLY",
+    "category": "sector",
+    "date": "2026-12-08",
+    "open": 117.04,
+    "high": 117.47,
+    "low": 116.38,
+    "close": 117.19,
+    "volume": 7568352,
+    "change": -0.14000000000000057,
+    "daily_return": -0.0011932157163555832
+  },
+  {
     "symbol": "^GSPC",
     "category": "benchmark",
     "date": "2025-07-22",
@@ -129439,8 +129799,20 @@
     "high": 7265.63,
     "low": 7200.67,
     "close": 7222.54,
-    "volume": 3197399000,
+    "volume": 5126310000,
     "change": -74.52999999999975,
     "daily_return": -0.010213688507853117
+  },
+  {
+    "symbol": "^GSPC",
+    "category": "benchmark",
+    "date": "2026-12-08",
+    "open": 7235.29,
+    "high": 7270.1,
+    "low": 7204.89,
+    "close": 7257.08,
+    "volume": 3050025000,
+    "change": 34.539999999999964,
+    "daily_return": 0.004782251119412279
   }
 ]
