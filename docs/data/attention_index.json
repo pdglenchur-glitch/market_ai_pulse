@@ -2820,6 +2820,12 @@
     "attention_index": 154.93390305781813
   },
   {
+    "article": "Artificial_intelligence",
+    "date": "2026-12-08",
+    "views": 24093,
+    "attention_index": 160.85592201896114
+  },
+  {
     "article": "ChatGPT",
     "date": "2025-07-22",
     "views": 112110,
@@ -5646,6 +5652,12 @@
     "attention_index": 45.627508696815624
   },
   {
+    "article": "ChatGPT",
+    "date": "2026-12-08",
+    "views": 45072,
+    "attention_index": 40.2033716885202
+  },
+  {
     "article": "Large_language_model",
     "date": "2025-07-22",
     "views": 4944,
@@ -8470,5 +8482,11 @@
     "date": "2026-12-07",
     "views": 5682,
     "attention_index": 114.92718446601941
+  },
+  {
+    "article": "Large_language_model",
+    "date": "2026-12-08",
+    "views": 7697,
+    "attention_index": 155.6836569579288
   }
 ]

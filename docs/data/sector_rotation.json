@@ -2090,8 +2090,14 @@
   {
     "symbol": "XLB",
     "date": "2026-12-08",
-    "volume": 14265013,
+    "volume": 14294000,
     "daily_return": -0.011407579273008436
+  },
+  {
+    "symbol": "XLB",
+    "date": "2026-12-09",
+    "volume": 12406400,
+    "daily_return": 0.012712693135145678
   },
   {
     "symbol": "XLC",
@@ -4184,8 +4190,14 @@
   {
     "symbol": "XLC",
     "date": "2026-12-08",
-    "volume": 7396998,
+    "volume": 7423300,
     "daily_return": 0.016922936948412334
+  },
+  {
+    "symbol": "XLC",
+    "date": "2026-12-09",
+    "volume": 6601000,
+    "daily_return": -0.003847186185917443
   },
   {
     "symbol": "XLE",
@@ -6278,8 +6290,14 @@
   {
     "symbol": "XLE",
     "date": "2026-12-08",
-    "volume": 19550208,
+    "volume": 19552300,
     "daily_return": 0.0027204352696430564
+  },
+  {
+    "symbol": "XLE",
+    "date": "2026-12-09",
+    "volume": 23592400,
+    "daily_return": 0.0025534631343760565
   },
   {
     "symbol": "XLF",
@@ -8372,8 +8390,14 @@
   {
     "symbol": "XLF",
     "date": "2026-12-08",
-    "volume": 35422336,
+    "volume": 35477200,
     "daily_return": 0.002133333333333288
+  },
+  {
+    "symbol": "XLF",
+    "date": "2026-12-09",
+    "volume": 43332400,
+    "daily_return": -0.0030157885400034523
   },
   {
     "symbol": "XLI",
@@ -10466,8 +10490,14 @@
   {
     "symbol": "XLI",
     "date": "2026-12-08",
-    "volume": 6497456,
+    "volume": 6501600,
     "daily_return": -0.0008387753879335352
+  },
+  {
+    "symbol": "XLI",
+    "date": "2026-12-09",
+    "volume": 10097500,
+    "daily_return": 0.010853270971997375
   },
   {
     "symbol": "XLK",
@@ -12560,8 +12590,14 @@
   {
     "symbol": "XLK",
     "date": "2026-12-08",
-    "volume": 8264164,
+    "volume": 8281100,
     "daily_return": 0.014755453793805391
+  },
+  {
+    "symbol": "XLK",
+    "date": "2026-12-09",
+    "volume": 12175000,
+    "daily_return": 0.008273268567847027
   },
   {
     "symbol": "XLP",
@@ -14654,8 +14690,14 @@
   {
     "symbol": "XLP",
     "date": "2026-12-08",
-    "volume": 10321554,
+    "volume": 10330800,
     "daily_return": -0.0050838290968090736
+  },
+  {
+    "symbol": "XLP",
+    "date": "2026-12-09",
+    "volume": 15770500,
+    "daily_return": -0.006414437921287273
   },
   {
     "symbol": "XLRE",
@@ -16748,8 +16790,14 @@
   {
     "symbol": "XLRE",
     "date": "2026-12-08",
-    "volume": 6168947,
+    "volume": 6309000,
     "daily_return": -0.0027155465037338187
+  },
+  {
+    "symbol": "XLRE",
+    "date": "2026-12-09",
+    "volume": 7804700,
+    "daily_return": 0.0029498525073746893
   },
   {
     "symbol": "XLU",
@@ -18842,8 +18890,14 @@
   {
     "symbol": "XLU",
     "date": "2026-12-08",
-    "volume": 26084174,
+    "volume": 26266400,
     "daily_return": -0.009963768115941978
+  },
+  {
+    "symbol": "XLU",
+    "date": "2026-12-09",
+    "volume": 21267400,
+    "daily_return": 0.0
   },
   {
     "symbol": "XLV",
@@ -20936,8 +20990,14 @@
   {
     "symbol": "XLV",
     "date": "2026-12-08",
-    "volume": 9843024,
+    "volume": 10122200,
     "daily_return": -0.0012949174490126745
+  },
+  {
+    "symbol": "XLV",
+    "date": "2026-12-09",
+    "volume": 9972900,
+    "daily_return": -0.006969205834683911
   },
   {
     "symbol": "XLY",
@@ -23030,7 +23090,13 @@
   {
     "symbol": "XLY",
     "date": "2026-12-08",
-    "volume": 7568352,
+    "volume": 7570400,
     "daily_return": -0.0011932157163555832
+  },
+  {
+    "symbol": "XLY",
+    "date": "2026-12-09",
+    "volume": 7701300,
+    "daily_return": -0.004095912620530796
   }
 ]

@@ -1743,5 +1743,10 @@
     "symbol": "^GSPC",
     "date": "2026-12-08",
     "rolling_20d_volatility": 0.016820004661204785
+  },
+  {
+    "symbol": "^GSPC",
+    "date": "2026-12-09",
+    "rolling_20d_volatility": 0.016818636999652765
   }
 ]
