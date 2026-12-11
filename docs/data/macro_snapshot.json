@@ -2296,6 +2296,13 @@
     "trend": "flat"
   },
   {
+    "series": "10y_yield",
+    "date": "2026-12-09",
+    "value": 4.92,
+    "change": -0.08999999999999986,
+    "trend": "down"
+  },
+  {
     "series": "cpi",
     "date": "2025-07-01",
     "value": 322.169,
@@ -2399,6 +2406,13 @@
     "value": 337.476,
     "change": 1.1779999999999973,
     "trend": "up"
+  },
+  {
+    "series": "cpi",
+    "date": "2026-11-01",
+    "value": 337.196,
+    "change": -0.2799999999999727,
+    "trend": "down"
   },
   {
     "series": "fed_funds_rate",
